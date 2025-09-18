@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Creative Project</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>🌟 My Portfolio</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <a href="#todo">To-Do</a>
+      <a href="#products">Products</a>
+    </nav>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <h2>👨‍💻 About Me</h2>
+    <p>Hello! I'm building creative web projects using HTML, CSS, and JavaScript. This site showcases my portfolio, a to-do app, and an e-commerce style product page.</p>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <h2>📂 Projects</h2>
+    <p>✔ Portfolio Website <br> ✔ To-Do List with Local Storage <br> ✔ Product Listing with Filtering & Sorting</p>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <h2>📩 Contact Me</h2>
+    <form id="contactForm">
+      <label>Name</label>
+      <input type="text" id="name" required>
+      <label>Email</label>
+      <input type="email" id="email" required>
+      <label>Message</label>
+      <textarea id="message" required></textarea>
+      <button type="submit">Send</button>
+      <p id="formMsg" class="hidden success">✅ Message Sent!</p>
+    </form>
+  </section>
+
+  <!-- To-Do List -->
+  <section id="todo" class="section">
+    <h2>✅ To-Do List</h2>
+    <form id="taskForm">
+      <input type="text" id="taskInput" placeholder="Enter task">
+      <button type="submit">Add</button>
+    </form>
+    <ul id="taskList"></ul>
+  </section>
+
+  <!-- Product Listing -->
+  <section id="products" class="section">
+    <h2>🛒 Product Listing</h2>
+    <div class="filters">
+      <select id="categoryFilter">
+        <option value="all">All Categories</option>
+        <option value="electronics">Electronics</option>
+        <option value="fashion">Fashion</option>
+      </select>
+
+      <select id="sortFilter">
+        <option value="default">Sort By</option>
+        <option value="priceLow">Price: Low to High</option>
+        <option value="priceHigh">Price: High to Low</option>
+        <option value="ratingHigh">Rating: High to Low</option>
+      </select>
+    </div>
+
+    <div class="product-grid" id="productGrid"></div>
+  </section>
+
+  <footer>
+    <p>© 2025 My Creative Project | Built with ❤️</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
